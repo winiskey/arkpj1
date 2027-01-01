@@ -1,0 +1,46 @@
+@font-face {
+  font-family: "Jingchu Seal";
+  src: url("jingchu-seal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0020, U+00B7, U+695A, U+6B4C, U+8346, U+8D30, U+E000-E001;
+}
+
+@font-face {
+  font-family: "Blackflow Folia";
+  src: url("blackflow-folia.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Keep these classes confined to the tournament lettering. */
+.jingchu, .jingchu-mark {
+  font-family: "Jingchu Seal", "Noto Serif SC", "Songti SC", SimSun, serif;
+  font-style: normal;
+  font-weight: 400;
+  font-synthesis: none;
+  text-indent: 0;
+  letter-spacing: normal;
+  white-space: nowrap;
+  line-height: 1;
+}
+.jingchu { font-variant-ligatures: none; }
+
+/* The original drawing has a 166 x 70 viewport. Its outlines extend past two edges. */
+.jingchu-mark {
+  display: inline-block;
+  width: calc(166em / 70);
+  height: 1em;
+  overflow: hidden;
+  vertical-align: middle;
+  font-feature-settings: "liga" 1;
+}
+.folia {
+  font: 400 1em/1.25 "Blackflow Folia", Georgia, serif;
+  font-synthesis: none;
+  letter-spacing: normal;
+  font-kerning: normal;
+}
+.folia-initials { font-feature-settings: "ss01" 1; }

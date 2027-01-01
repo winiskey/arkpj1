@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN" class="no-seal has-voynich" data-face="voynich">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d15">
+  <title>伏尼契手稿 · 星轨题字试排 | 荆楚歌</title>
+  <link rel="icon" href="../art/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../fonts/type.css">
+  <link rel="stylesheet" href="../blackflow.css">
+  <link rel="stylesheet" href="faces.css">
+  <link rel="stylesheet" href="study.css">
+</head>
+<body>
+  <main id="world" data-room="cover">
+    <section class="scene cover" aria-label="黑流树海封面试排">
+      <div class="cosmos" aria-hidden="true">
+        <div class="firmament"></div>
+        <div class="firmament-orbit">
+          <svg class="meridians" viewBox="-750 -370 1500 740" fill="none" stroke="currentColor">
+            <ellipse rx="684" ry="204" transform="rotate(-12)" opacity=".73"/>
+            <ellipse rx="673" ry="197" transform="rotate(-12)" opacity=".37" stroke-dasharray="87 5 3 6 2 72"/>
+            <ellipse rx="561" ry="165" transform="rotate(19)" opacity=".52"/>
+            <path d="M-740 0H740M0 -342V344" opacity=".49"/>
+          </svg>
+          <img class="eclipse" src="../art/eclipse.webp" alt="">
+          <svg class="dial" viewBox="-360 -360 720 720">
+            <defs>
+              <path id="north" d="M-268 0 A268 268 0 0 1 268 0"/>
+              <path id="south" d="M-276 0 A276 276 0 0 0 276 0"/>
+            </defs>
+            <g fill="none" stroke="currentColor" stroke-width=".96" id="lunar-sign">
+              <path d="M0 -296 -25 -252H25ZM0 -316V-224"/>
+              <circle cy="-271" r="15"/><circle cy="-271" r="9" stroke-dasharray="2 3"/>
+              <path d="M0 -281 Q0 -271 -10 -271 Q0 -271 0 -261 Q0 -271 10 -271 Q0 -271 0 -281" fill="currentColor"/>
+            </g>
+            <use href="#lunar-sign" transform="rotate(180)"/>
+            <text class="ring-script">
+              <textPath href="#north" startOffset="27%" data-latin="The Blackflow">8az ae 1coe 8ae</textPath>
+              <textPath href="#north" startOffset="75%" data-latin="of Drowning Seekers" id="first-line">fa19s 9hae ay Akam</textPath>
+              <textPath href="#south" startOffset="25%" data-latin="Jingchu Song">k1c89 4ohcc89 4oc79</textPath>
+              <textPath href="#south" startOffset="72%" data-latin="Volume III">2oh19 1kcc9 1okcc9</textPath>
+            </text>
+            <text class="ring-script ring-script-narrow">
+              <textPath href="#north" startOffset="76%" data-latin="The Blackflow">fa19s 9hae ay Akam</textPath>
+              <textPath href="#south" startOffset="23%" data-latin="of Drowning Seekers">k1c89 4ohcc89 4oc79</textPath>
+            </text>
+          </svg>
+        </div>
+        <img class="wanderer stag" src="../art/stag.webp" alt="">
+        <img class="wanderer horse" src="../art/horse.webp" alt="">
+        <img class="wanderer fawn" src="../art/fawn.webp" alt="">
+        <img class="wanderer wisp" src="../art/wisp.webp" alt="">
+        <div class="boughs"></div>
+      </div>
+      <header class="study-heading">
+        <img src="../art/mark.svg" alt="">
+        <h1>伏尼契手稿<span aria-hidden="true"></span>星轨试排</h1>
+        <button id="open-specimen" type="button" aria-haspopup="dialog">查看字样<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 17 16 4M5 4H16V15"/></svg></button>
+      </header>
+      <div class="frontispiece">
+        <svg class="crown" viewBox="-68 -45 136 69" fill="none" stroke="currentColor" aria-hidden="true">
+          <path d="M0 20V-44M-63 9H63M0 -31 -23 9H23Z"/>
+          <circle cy="-6" r="21"/><circle cy="-6" r="16" stroke-dasharray="2 4"/>
+          <path id="petal" d="M0 9Q-32 5 -32 -18Q-7 -18 0 9Q-25 18 -42 -3 Q-37 -1 -29 -3"/>
+          <use href="#petal" transform="scale(-1 1)"/>
+          <use href="#petal" transform="scale(1 -1)"/>
+          <circle cx="-52" cy="9" r="2"/><circle cx="52" cy="9" r="2"/>
+        </svg>
+        <h2 id="title" class="jingchu">荆楚歌</h2>
+        <p class="inscription folia folia-initials" lang="en">Jingchu Song</p>
+        <p class="theme">沉沦者的黑流树海</p>
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+    </section>
+    <div class="chooser">
+      <fieldset aria-label="选择星轨字体">
+        <label>
+          <input type="radio" name="face" value="folia" aria-label="Blackflow Folia">
+          <span class="swatch folia" aria-hidden="true">Jingchu<span class="long">&nbsp;Song</span></span>
+          <span class="name" lang="en"><span class="long">Blackflow </span>Folia</span>
+        </label>
+        <label>
+          <input type="radio" name="face" value="voynich" aria-label="Voynich 123" checked>
+          <span class="swatch voynich" aria-hidden="true">fa19s 9hae</span>
+          <span class="name" lang="en">Voynich<span class="long"> 123</span></span>
+        </label>
+        <label>
+          <input type="radio" name="face" value="fairfax" aria-label="Fairfax V101 HD">
+          <span class="swatch fairfax" aria-hidden="true">fa19s 9hae</span>
+          <span class="name" lang="en">Fairfax<span class="long"> V101 HD</span></span>
+        </label>
+        <label id="local-choice" hidden>
+          <input type="radio" name="face" value="local" aria-label="本地字体">
+          <span class="swatch local" aria-hidden="true">Song</span>
+          <span class="name">本地字体</span>
+        </label>
+      </fieldset>
+      <label class="also"><input id="include-title" type="checkbox">同时替换英文标题</label>
+      <p class="warning" role="status" hidden></p>
+    </div>
+  </main>
+
+  <dialog aria-labelledby="sample-title">
+    <div class="sheet">
+      <header>
+        <h2 id="sample-title">字形对照</h2>
+        <form method="dialog"><button type="submit" aria-label="关闭字样" autofocus>×</button></form>
+      </header>
+      <div class="editor">
+        <label for="typed">试写</label>
+        <input id="typed" type="text" value="Jingchu Song" aria-label="试写内容" maxlength="48" lang="en" spellcheck="false" autocomplete="off">
+        <button id="opening" type="button">手稿开篇</button>
+        <button id="reset" type="button">还原</button>
+      </div>
+      <p class="hint" id="sample-note" aria-live="polite"></p>
+      <p id="missing" role="status" hidden></p>
+      <div class="file-tools">
+        <input id="local-file" type="file" accept=".ttf,.otf,.woff,.woff2" hidden>
+        <button id="pick-file" type="button" aria-describedby="file-hint">试用本地字体</button>
+        <small id="file-hint">TTF / OTF / WOFF / WOFF2 · 仅在本页预览</small>
+        <button id="forget-file" type="button" hidden>移除</button>
+      </div>
+      <p id="file-status" role="status"></p>
+      <div class="row" id="local-row" hidden>
+        <div><h3 id="filename" dir="auto"></h3><button id="show-cover" type="button">看封面</button></div>
+        <p class="example local" aria-hidden="true"></p>
+      </div>
+      <div class="row">
+        <div><h3 lang="en">Blackflow Folia</h3><span>现用英文</span></div>
+        <p class="example folia folia-initials" lang="en">Jingchu Song</p>
+      </div>
+      <div class="row">
+        <div><h3 lang="en">Voynich 123</h3><a href="Voynich123.woff2" download>下载 WOFF2</a></div>
+        <p class="example voynich" aria-hidden="true">Jingchu Song</p>
+      </div>
+      <div class="row">
+        <div><h3 lang="en">Fairfax V101 HD</h3><a href="FairfaxV101HD.ttf" download>下载 TTF</a></div>
+        <p class="example fairfax" aria-hidden="true">Jingchu Song</p>
+      </div>
+      <footer>Voynich 123 由 Glenn Claston 设计，William Porquet 修订。Fairfax V101 HD 由 Kreative Software 提供，使用 <a href="OFL.txt" target="_blank" rel="noopener">SIL OFL 1.1</a>。</footer>
+    </div>
+  </dialog>
+  <script src="study.js"></script>
+</body>
+</html>

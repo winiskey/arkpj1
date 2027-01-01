@@ -1,0 +1,7 @@
+# Art generation, outline conversion, proofing and offline packaging (Python 3.12)
+Pillow==12.3.0
+numpy==2.4.3
+fonttools==4.69.1
+Brotli==1.2.1
+skia-pathops==0.9.2
+uharfbuzz==0.57.0

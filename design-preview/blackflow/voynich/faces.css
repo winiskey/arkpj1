@@ -1,0 +1,15 @@
+/* Sources and rights notices are in README.md and OFL.txt. */
+@font-face {
+  font-family: "Voynich 123";
+  src: url("Voynich123.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Fairfax V101 HD";
+  src: url("FairfaxV101HD.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}

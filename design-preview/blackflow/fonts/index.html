@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091318">
+  <title>荆楚歌贰 · 字标对照与英文试排</title>
+  <link rel="preload" href="jingchu-seal.woff2" as="font" crossorigin>
+  <link rel="preload" href="blackflow-folia.woff2" as="font" crossorigin>
+  <link rel="stylesheet" href="type.css">
+  <link rel="stylesheet" href="specimen.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>荆楚歌<span></span>字体样张</h1>
+      <small class="folia" lang="en">Blackflow &nbsp; / &nbsp; Vol. III</small>
+    </header>
+    <section class="chinese" aria-labelledby="seal-title">
+      <h2 id="seal-title"><b>01</b>中文题字 <i class="folia" lang="en">Jingchu Seal</i></h2>
+      <div class="specimens">
+        <figure>
+          <div class="view"><img alt="荆楚歌贰原字标" src="title-bitmap.svg"></div>
+          <figcaption>原 SVG</figcaption>
+        </figure>
+        <figure>
+          <div class="view"><span class="jingchu-mark">荆楚歌贰</span></div>
+          <figcaption>网页字体 · 四字连排</figcaption>
+        </figure>
+      </div>
+      <details class="comparison" open>
+        <summary>滑动对照原图与字体</summary>
+        <div class="overlay">
+          <div class="view"><img alt="" src="title-bitmap.svg"><span class="jingchu-mark">荆楚歌贰</span></div>
+        </div>
+        <label class="slider">原图<input type="range" min="0" max="100" value="50" aria-label="左侧原图的显示比例">字体</label>
+        <div class="individual"><span class="jingchu">荆</span><span class="jingchu">楚</span><span class="jingchu">歌</span><span class="jingchu">贰</span></div>
+        <p>单字保留原稿笔画。打开标准连字，连续输入「荆楚歌贰」即可显示完整字标，包含塔形标志和分隔纹样。</p>
+      </details>
+    </section>
+    <section aria-labelledby="folia-title" class="latin">
+      <h2 id="folia-title"><b>02</b>英文手写体 <i class="folia" lang="en">Blackflow Folia</i></h2>
+      <p lang="en" class="folio-title folia folia-initials">Jingchu Song</p>
+      <p lang="en" class="folio-subtitle folia">The Blackflow of Drowning Seekers</p>
+      <div class="alphabet folia" lang="en">
+        <p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+        <p>abcdefghijklmnopqrstuvwxyz</p>
+        <p>0123456789 &nbsp; &amp; ? ! . , : “ ” – + /</p>
+      </div>
+      <div class="settings">
+        <label for="test" class="test-label">英文试排</label>
+        <label><input type="checkbox" id="initials" checked>花体 J、S、g</label>
+        <label><input type="checkbox" id="pairs" checked>连写</label>
+      </div>
+      <textarea class="folia folia-initials" id="test" rows="2" spellcheck="false" maxlength="350" lang="en">In the forest, the first leaves unfold.
+Jingchu Song  /  Field Manual</textarea>
+      <div class="options">
+        <label>字号<input type="range" id="size" min="18" max="120" value="58"><output for="size">58 px</output></label>
+        <button type="button" id="reset">还原样文</button>
+      </div>
+    </section>
+    <footer>
+      <span id="status" role="status">正在载入字体…</span>
+      <div>
+        <a href="jingchu-seal.woff2" download>中文 WOFF2</a>
+        <a href="blackflow-folia.woff2" download>英文 WOFF2</a>
+      </div>
+    </footer>
+  </main>
+  <script src="specimen.js"></script>
+</body>
+</html>
